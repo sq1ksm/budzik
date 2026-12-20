@@ -2,6 +2,7 @@ Zegar z Alarmem na Arduino<br>
 Opis Projektu<br>
 Ten projekt to zegar z funkcją alarmu oparty na platformie Arduino Nano, który wykorzystuje wyświetlacz OLED i zegar RTC DS3231. Zegar wyświetla aktualną datę, godzinę i temperaturę na ekranie OLED. Dodatkowo, umożliwia ustawienie godziny i minuty alarmu za pomocą przycisków oraz zapisanie tych ustawień w pamięci EEPROM, dzięki czemu alarm pozostaje zapamiętany nawet po odłączeniu zasilania. Projekt jest również wyposażony w brzęczyk, który generuje dźwięk w momencie włączenia alarmu.<br>
 
+
 Cechy<br>
 Wyświetlanie Aktualnego Czasu i Daty:<br>
 Wyświetlacz OLED prezentuje bieżącą datę, godzinę i temperaturę.<br>
